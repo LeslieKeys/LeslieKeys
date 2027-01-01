@@ -32,10 +32,7 @@ leslie@LesliedeMacBook-Air ~ ❯ fastfetch
                                   Terminal Font: MesloLGS-NF-Regular (12pt)
                                   CPU: Apple M5 (4+6) @ 4.46 GHz
                                   GPU: Apple M5 (8) @ 1.58 GHz [Integrated]
-                                  Memory: 13.95 GiB / 16.00 GiB (87%)
-                                  Swap: 1.99 GiB / 3.00 GiB (66%)
-                                  Disk (/): 209.11 GiB / 460.38 GiB (45%) - apfs [Read-only]
-                                  Local IP (en0): 10.110.81.216/24
+                                  Memory: 16.00 GiB / 16.00 GiB (100%)
                                   Battery (bq40z651): 100% [AC Connected]
                                   Power Adapter: 100W
                                   Locale: zh_HK.UTF-8
